@@ -1,33 +1,30 @@
-# Ex.No:3(A)  STRING AND ITS OPERATIONS IN JAVA
+# Ex.No:3(d)    STRING BUILDER IN JAVA
+
 ## AIM:
-To create a java program to read input and print length of the string in java.
+To Create a java program use replace() method replaces the given String from the specified beginIndex and endIndex and use stringbuilder
 
 ## ALGORITHM :
-1.Start the program.
+1.  Start the Program
+2.	Import `Scanner` and define class `replace`
+3.	In `main`:
+-	a) Create `Scanner` object `sc`
+-	b) Read a string `str` from user input
+4.	Create a `StringBuilder` object `sb` initialized with `str`
+5.	Use the `replace()` method to replace characters from index 1 to 3 with "Java"
+6.	Print the modified string using `sb.toString()`
+7.	End
 
-2.Define a class named Addition.
 
-3.Declare two private integer variables, num1 and num2.
 
-4.Define a private method add() that:
-a)  Returns the sum of num1 and num2.
 
-5.Define a public method display(int n1, int n2) that:
-a)  Assigns n1 to num1 and n2 to num2.
-b)  Calls the add() method and prints the result using System.out.println.
 
-6Define the main method as static.
-a)  Create an instance of the Addition class called ad.
-b)  Call the display(8, 9) method on the ad object.
-
-7.End the program.
 
 ## PROGRAM:
  ```
 /*
-Program to implement a String and its Operations using Java
-Developed by: Arjun K
-RegisterNumber: 212224040028
+Program to implement a String Builder using Java
+Developed by: Daisy R
+RegisterNumber: 212223220016
 */
 ```
 
@@ -35,30 +32,27 @@ RegisterNumber: 212224040028
 ```
 import java.util.Scanner;
 
-public class StringEqualityCheck {
+public class StringBuilderAppend {
+
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-
-        
-        
-        String string1 = scanner.nextLine();
-
-       
-        String string2 = scanner.nextLine();
-
-        
-        boolean areEqual = string1.equals(string2);
-
-       
-        System.out.println(areEqual);
-
+        String input = scanner.nextLine();
         scanner.close();
+
+        StringBuilder sb1 = new StringBuilder(input); // Initialize with input
+        sb1.append("s");
+
+        System.out.println("sb1 = " + sb1.toString());
     }
 }
 ```
 
+
 ## OUTPUT:
-<img width="513" alt="IMG1" src="https://github.com/user-attachments/assets/efe35baa-fdd2-4dea-a602-c54201aee16d" />
+
+<img width="396" alt="Image" src="https://github.com/user-attachments/assets/a4d4c276-cb4b-497b-9c75-2ec65537a593" />
 
 ## RESULT:
-Thus the java Program to read input and print length of the string in java was executed successfully.
+Thus the java program use replace() method replaces the given String from the specified beginIndex and endIndex and use stringbuilder was executed successfully.
+
+
